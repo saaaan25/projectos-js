@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador de Clics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Contador de clics</h1>
+  <button id="btn">Haz clic</button>
+  <p id="contador">Clics: 0</p>
+
+  <script>
+    let contador = 0;
+    document.getElementById("btn").addEventListener("click", () => {
+      contador++;
+      document.getElementById("contador").textContent = "Clics: " + contador;
+    });
+  </script>
+</body>
+</html>
